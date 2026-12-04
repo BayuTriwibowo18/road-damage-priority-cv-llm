@@ -1,1 +1,9 @@
 # road-damage-priority-cv-llm
+
+SISTEM PENDUKUNG KEPUTUSAN PRIORITAS PEMELIHARAAN JALAN BERBASIS CITRA COMPUTER VISION DAN LARGE LANGUAGE MODEL
+
+
+Kerusakan jalan di Kota Malang masih menjadi persoalan yang berulang. Data Malang Satu Data 2024 mencatat sekitar 45 km dari 941,39 km jalan berada dalam kondisi rusak ringan hingga rusak berat. Penilaian kondisi jalan selama ini bergantung pada survei lapangan yang memakan waktu, tenaga, dan biaya, sehingga menentukan ruas mana yang ditangani lebih dulu sulit dilakukan secara cepat dan konsisten.
+Penelitian ini merancang sistem pendukung keputusan yang mengubah foto permukaan jalan menjadi daftar prioritas pemeliharaan. Tahap deteksi memakai model deteksi objek keluarga YOLO yang dilatih pada dataset publik RDD2022 untuk mengenali lubang, retak memanjang, retak melintang, dan retak buaya, kemudian diuji pada foto lokal beberapa ruas jalan di Kota Malang. Hasil deteksi diubah menjadi luas relatif kerusakan pada setiap segmen jalan dan tingkat keparahan dengan ambang yang mengadopsi Surface Distress Index. Prioritas ruas dihitung menggunakan Analytical Hierarchy Process dari tiga kriteria, yaitu jenis kerusakan, luas relatif beserta keparahan, dan fungsi jalan.
+Large Language Model dimanfaatkan untuk menyusun laporan pemeliharaan berbahasa Indonesia dari data terstruktur hasil perhitungan tersebut, tanpa melakukan perhitungan sendiri. Kualitas laporan dibandingkan dengan laporan berbasis templat.
+Evaluasi mencakup kinerja deteksi melalui presisi, recall, F1, dan mAP, kesesuaian peringkat prioritas dengan penilaian pakar melalui korelasi Spearman, serta kegunaan sistem melalui System Usability Scale dan User Acceptance Test. Keluaran penelitian berupa aplikasi yang menampilkan hasil deteksi, skor, peringkat ruas, dan laporan pemeliharaan.
